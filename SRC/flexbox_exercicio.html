@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Flexbox</title>
+</head>
+<body>
+    <style>
+        .menu{
+            height: 50vh;
+            width: 100vw;
+            display: flex;
+            flex-direction: row;
+            justify-content: space-between;
+            align-items: flex-start;
+        }
+
+        .item2{
+            height: 150px;
+            width: 100px;
+            align-self: flex-start;
+            background-color: rgb(226, 130, 213);
+            border: solid black 1px;
+        }
+
+        .item1, .item3{
+            height: 100px;
+            width: 100px;
+            background-color: rgb(226, 130, 213);
+            border: solid black 1px;
+        }
+    </style>
+    <main>
+        <section class="menu">
+            <div class="item1">A</div>
+            <div class="item2">B</div>
+            <div class="item3">C</div>
+        </section>
+    </main>
+</body>
+</html>
