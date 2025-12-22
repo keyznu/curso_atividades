@@ -1,0 +1,18 @@
+.container{
+    display: grid;
+    grid-template-columns: 2fr repeat(3, 1fr);
+    grid-template-rows: auto auto;
+    gap: 5px;
+    /* align-items: normal;
+    justify-items: normal;
+    align-content: space-evenly;
+    justify-content: normal; */
+    place-content: center center;
+    border: 1px solid blue;
+    height: 40vh;
+}
+
+.item{
+    border: 1px solid red;
+    padding: 5px;
+}
